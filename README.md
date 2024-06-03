@@ -2,10 +2,11 @@
 
 ## I'm Aksel Boutroue-Faret, a frontend developper
 
-Though I say I'm a frontend developper, I'm also an artist and a game developper.
-I specialize in all these trades equally well.
+Within frontend, I enjoy comming up with new, appealing and interactive design. I also enjoy coding whatever designs I have in mind. 
+When designing, I use Figma to thoroughly plan whatever projects I'm entrustsed with. The design should best combine how eye-catching the design is along with how feasible the project is within the given time.
+In terms of coding, the programming languages I'm most familiar with is Javascript, along with the use of certain tools like React, Typescript. For design tools ( CSS ), I use mostly tailwind.
 
-Whatever people are looking for in me, design and coding is what I do best!
+Whatever people are looking for in me, design and coding are my game!
 
 <!--
 **AkselBF/AkselBF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
